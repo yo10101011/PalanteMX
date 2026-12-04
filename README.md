@@ -167,6 +167,13 @@ scripts/semilla/      deterministic test-data generator
 firestore.rules       Firestore security rules
 ```
 
+## Team
+
+PalanteMX was designed and built by a two-person team of Computer Engineering students at Universidad de Ixtlahuaca CUI:
+
+- **Yoselin Sandoval**: [GitHub](https://github.com/yo10101011) · [LinkedIn](https://www.linkedin.com/in/yoselin-sandoval-8890b5451)
+- **Rodrigo**: [GitHub](https://github.com/rodrigo10101010)
+
 ## Status
 
 School project, working prototype. All data shown in the app and in the analysis is simulated test data.
